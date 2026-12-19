@@ -6,6 +6,12 @@ Twitch channel : https://www.twitch.tv/charlelee
 Profil : https://osu.ppy.sh/users/10434787 
 
 
+# [CharleLee Amanita](https://drive.google.com/file/d/1haYhhKL6nKDK5UN1gRlxAKUEYH5Tk80f/view?usp=sharing)
+![](https://i.imgur.com/7jEnbOz.png)
+
+# [CharleLee Amanita DT](https://drive.google.com/file/d/1Dp-4RNyXRXI6kAE_T-G6mYyzWZeY4HV_/view?usp=sharing)
+![](https://i.imgur.com/uA7jQAF.png)
+
 # [CharleLee low color](https://drive.google.com/file/d/17xbVOrtahBDPlVGJMGMCkb7NSDUZrE1j/view?usp=drive_link)
 ![](https://i.imgur.com/C0UyDu3.jpeg)
 
